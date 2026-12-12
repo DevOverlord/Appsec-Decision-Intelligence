@@ -1,5 +1,6 @@
 # AppSec Decision Intelligence
 
+> **Author:** Devjyoti Raha
 A deterministic, evidence-first decision platform for application-security findings.
 
 ## Why this exists
